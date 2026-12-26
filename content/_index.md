@@ -14,8 +14,6 @@ My research interests include Natural Language Processing, Evaluation, Pluralist
 
 For more about my work, please see my [publications.](/publications/) -->
 
-<br>
-
 Hi there!
 
 I am a first-year PhD student at the [University of Utah](https://www.utah.edu/) and a member of [UtahNLP](https://nlp.cs.utah.edu/). I am advised by Prof. [Ana Marasović](https://www.anamarasovic.com/). I currently work on questions around the societal impacts of AI, particularly how people interact with, seek help from, and come to rely on large language models in everyday life. 
