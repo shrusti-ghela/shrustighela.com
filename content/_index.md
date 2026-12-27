@@ -26,7 +26,7 @@ Before starting my PhD, I split my time between working as an [Independent Resea
 
 I am always interested in meeting new people and learning about what they are working on. Please feel free to [reach out](mailto:shrustighela1@gmail.com) if you would like to talk about my research, yours, or anything else!
 
-<br>
+<!-- <br> -->
 
 <!-- [Read my full story →](/story-of-me/) -->
 
