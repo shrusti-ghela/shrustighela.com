@@ -16,7 +16,7 @@ For more about my work, please see my [publications.](/publications/) -->
 
 Hi there!
 
-I am a first-year PhD student at the [University of Utah](https://www.utah.edu/) and a member of [UtahNLP](https://nlp.cs.utah.edu/). I am advised by Prof. [Ana Marasović](https://www.anamarasovic.com/). I currently work on questions around the societal impacts of AI, particularly how people interact with, seek help from, and come to rely on large language models in everyday life. 
+I am a first-year PhD student at the [University of Utah](https://www.utah.edu/) and a member of [UtahNLP](https://nlp.cs.utah.edu/). I am fortunate to be advised by Professor [Ana Marasović](https://www.anamarasovic.com/). I currently work on questions around the societal impacts of AI, particularly how people interact with, seek help from, and come to rely on large language models in everyday life. 
 
 
 Before starting my PhD, I split my time between working as an [Independent Researcher](https://en.wikipedia.org/wiki/Independent_scientist) and working on [Routing Optimization](https://en.wikipedia.org/wiki/Vehicle_routing_problem) problems at [WM](https://www.wm.com/). Before that, I earned a master’s degree in [Data Science](https://www.washington.edu/datasciencemasters/) at the [University of Washington](https://www.washington.edu/), which is also where I first got into research.
